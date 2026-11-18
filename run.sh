@@ -19,9 +19,9 @@ tc qdisc add dev lo root netem delay 100ms limit 1000000
 
 ulimit -n 100000
 
-configurations="224 240 256 272 288 304 320"
+configurations="304 320"
 cores="2 4 6 8"
-program="wonderboom horn"
+program="horn"
 
 for prog in $program; do
   for x in $configurations; do

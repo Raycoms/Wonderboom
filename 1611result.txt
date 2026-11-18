@@ -1,0 +1,1631 @@
+Running Configuration: 224 Cores: 2
+Time final: 2127
+Time final: 1803
+Time final: 1777
+Time final: 1764
+Time final: 1769
+Time final: 1771
+Time final: 1755
+Time final: 1771
+Time final: 1768
+Time final: 1761
+wonderboom Result final: [2127, 1803, 1777, 1764, 1769, 1771, 1755, 1771, 1768, 1761] for Args { inner: ["/usr/local/bin/tree", "224", "2", "wonderboom"] } and 3
+Time final: 1264
+Time final: 1256
+Time final: 1269
+Time final: 1261
+Time final: 1276
+Time final: 1262
+Time final: 1257
+Time final: 1252
+Time final: 1308
+Time final: 1576
+wonderboom Result final: [1264, 1256, 1269, 1261, 1276, 1262, 1257, 1252, 1308, 1576] for Args { inner: ["/usr/local/bin/tree", "224", "2", "wonderboom"] } and 10
+Time final: 1356
+Time final: 1364
+Time final: 1645
+Time final: 1458
+Time final: 1380
+Time final: 1545
+Time final: 1474
+Time final: 1349
+Time final: 1344
+Time final: 1375
+wonderboom Result final: [1356, 1364, 1645, 1458, 1380, 1545, 1474, 1349, 1344, 1375] for Args { inner: ["/usr/local/bin/tree", "224", "2", "wonderboom"] } and 100
+Running Configuration: 224 Cores: 4
+Time final: 1296
+Time final: 1294
+Time final: 1280
+Time final: 1304
+Time final: 1303
+Time final: 1298
+Time final: 1285
+Time final: 1311
+Time final: 1291
+Time final: 1293
+wonderboom Result final: [1296, 1294, 1280, 1304, 1303, 1298, 1285, 1311, 1291, 1293] for Args { inner: ["/usr/local/bin/tree", "224", "4", "wonderboom"] } and 3
+Time final: 1016
+Time final: 1022
+Time final: 1024
+Time final: 1014
+Time final: 1025
+Time final: 1010
+Time final: 1025
+Time final: 1022
+Time final: 1018
+Time final: 1029
+wonderboom Result final: [1016, 1022, 1024, 1014, 1025, 1010, 1025, 1022, 1018, 1029] for Args { inner: ["/usr/local/bin/tree", "224", "4", "wonderboom"] } and 10
+Time final: 900
+Time final: 895
+Time final: 900
+Time final: 903
+Time final: 906
+Time final: 889
+Time final: 905
+Time final: 912
+Time final: 912
+Time final: 909
+wonderboom Result final: [900, 895, 900, 903, 906, 889, 905, 912, 912, 909] for Args { inner: ["/usr/local/bin/tree", "224", "4", "wonderboom"] } and 100
+Running Configuration: 224 Cores: 6
+Time final: 1047
+Time final: 1033
+Time final: 1037
+Time final: 1028
+Time final: 1040
+Time final: 1030
+Time final: 1787
+Time final: 1038
+Time final: 1028
+Time final: 1029
+wonderboom Result final: [1047, 1033, 1037, 1028, 1040, 1030, 1787, 1038, 1028, 1029] for Args { inner: ["/usr/local/bin/tree", "224", "6", "wonderboom"] } and 3
+Time final: 842
+Time final: 826
+Time final: 824
+Time final: 1807
+Time final: 841
+Time final: 822
+Time final: 838
+Time final: 1995
+Time final: 1597
+Time final: 2032
+wonderboom Result final: [842, 826, 824, 1807, 841, 822, 838, 1995, 1597, 2032] for Args { inner: ["/usr/local/bin/tree", "224", "6", "wonderboom"] } and 10
+Time final: 755
+Time final: 752
+Time final: 757
+Time final: 753
+Time final: 740
+Time final: 746
+Time final: 746
+Time final: 747
+Time final: 751
+Time final: 750
+wonderboom Result final: [755, 752, 757, 753, 740, 746, 746, 747, 751, 750] for Args { inner: ["/usr/local/bin/tree", "224", "6", "wonderboom"] } and 100
+Running Configuration: 224 Cores: 8
+Time final: 905
+Time final: 910
+Time final: 896
+Time final: 915
+Time final: 898
+Time final: 897
+Time final: 902
+Time final: 900
+Time final: 908
+Time final: 901
+wonderboom Result final: [905, 910, 896, 915, 898, 897, 902, 900, 908, 901] for Args { inner: ["/usr/local/bin/tree", "224", "8", "wonderboom"] } and 3
+Time final: 1757
+Time final: 747
+Time final: 749
+Time final: 746
+Time final: 748
+Time final: 743
+Time final: 750
+Time final: 758
+Time final: 753
+Time final: 740
+wonderboom Result final: [1757, 747, 749, 746, 748, 743, 750, 758, 753, 740] for Args { inner: ["/usr/local/bin/tree", "224", "8", "wonderboom"] } and 10
+Time final: 691
+Time final: 691
+Time final: 1682
+Time final: 678
+Time final: 693
+Time final: 684
+Time final: 686
+Time final: 691
+Time final: 703
+Time final: 693
+wonderboom Result final: [691, 691, 1682, 678, 693, 684, 686, 691, 703, 693] for Args { inner: ["/usr/local/bin/tree", "224", "8", "wonderboom"] } and 100
+Running Configuration: 240 Cores: 2
+Time final: 2614
+Time final: 2330
+Time final: 2470
+Time final: 2308
+Time final: 2445
+Time final: 2418
+Time final: 2442
+Time final: 2324
+Time final: 2287
+Time final: 2337
+wonderboom Result final: [2614, 2330, 2470, 2308, 2445, 2418, 2442, 2324, 2287, 2337] for Args { inner: ["/usr/local/bin/tree", "240", "2", "wonderboom"] } and 3
+Time final: 1397
+Time final: 1384
+Time final: 1376
+Time final: 1401
+Time final: 1391
+Time final: 1397
+Time final: 1384
+Time final: 1384
+Time final: 1676
+Time final: 1735
+wonderboom Result final: [1397, 1384, 1376, 1401, 1391, 1397, 1384, 1384, 1676, 1735] for Args { inner: ["/usr/local/bin/tree", "240", "2", "wonderboom"] } and 10
+Time final: 1449
+Time final: 1515
+Time final: 1479
+Time final: 1402
+Time final: 1479
+Time final: 1402
+Time final: 1406
+Time final: 1502
+Time final: 1403
+Time final: 1419
+wonderboom Result final: [1449, 1515, 1479, 1402, 1479, 1402, 1406, 1502, 1403, 1419] for Args { inner: ["/usr/local/bin/tree", "240", "2", "wonderboom"] } and 100
+Running Configuration: 240 Cores: 4
+Time final: 2590
+Time final: 1438
+Time final: 1432
+Time final: 1434
+Time final: 1445
+Time final: 1455
+Time final: 1457
+Time final: 1448
+Time final: 1442
+Time final: 1435
+wonderboom Result final: [2590, 1438, 1432, 1434, 1445, 1455, 1457, 1448, 1442, 1435] for Args { inner: ["/usr/local/bin/tree", "240", "4", "wonderboom"] } and 3
+Time final: 1098
+Time final: 1096
+Time final: 1100
+Time final: 1084
+Time final: 1107
+Time final: 1088
+Time final: 1099
+Time final: 1120
+Time final: 1082
+Time final: 1101
+wonderboom Result final: [1098, 1096, 1100, 1084, 1107, 1088, 1099, 1120, 1082, 1101] for Args { inner: ["/usr/local/bin/tree", "240", "4", "wonderboom"] } and 10
+Time final: 2141
+Time final: 950
+Time final: 939
+Time final: 959
+Time final: 944
+Time final: 945
+Time final: 955
+Time final: 940
+Time final: 958
+Time final: 950
+wonderboom Result final: [2141, 950, 939, 959, 944, 945, 955, 940, 958, 950] for Args { inner: ["/usr/local/bin/tree", "240", "4", "wonderboom"] } and 100
+Running Configuration: 240 Cores: 6
+Time final: 1152
+Time final: 2349
+Time final: 2347
+Time final: 1896
+Time final: 1154
+Time final: 2118
+Time final: 1144
+Time final: 1166
+Time final: 1146
+Time final: 1149
+wonderboom Result final: [1152, 2349, 2347, 1896, 1154, 2118, 1144, 1166, 1146, 1149] for Args { inner: ["/usr/local/bin/tree", "240", "6", "wonderboom"] } and 3
+Time final: 878
+Time final: 895
+Time final: 1430
+Time final: 1648
+Time final: 893
+Time final: 883
+Time final: 1906
+Time final: 890
+Time final: 878
+Time final: 1917
+wonderboom Result final: [878, 895, 1430, 1648, 893, 883, 1906, 890, 878, 1917] for Args { inner: ["/usr/local/bin/tree", "240", "6", "wonderboom"] } and 10
+Time final: 789
+Time final: 797
+Time final: 795
+Time final: 783
+Time final: 790
+Time final: 781
+Time final: 1961
+Time final: 786
+Time final: 779
+Time final: 780
+wonderboom Result final: [789, 797, 795, 783, 790, 781, 1961, 786, 779, 780] for Args { inner: ["/usr/local/bin/tree", "240", "6", "wonderboom"] } and 100
+Running Configuration: 240 Cores: 8
+Time final: 988
+Time final: 987
+Time final: 995
+Time final: 994
+Time final: 2217
+Time final: 1551
+Time final: 991
+Time final: 1003
+Time final: 991
+Time final: 989
+wonderboom Result final: [988, 987, 995, 994, 2217, 1551, 991, 1003, 991, 989] for Args { inner: ["/usr/local/bin/tree", "240", "8", "wonderboom"] } and 3
+Time final: 797
+Time final: 792
+Time final: 793
+Time final: 787
+Time final: 792
+Time final: 800
+Time final: 789
+Time final: 795
+Time final: 797
+Time final: 793
+wonderboom Result final: [797, 792, 793, 787, 792, 800, 789, 795, 797, 793] for Args { inner: ["/usr/local/bin/tree", "240", "8", "wonderboom"] } and 10
+Time final: 715
+Time final: 722
+Time final: 712
+Time final: 719
+Time final: 729
+Time final: 721
+Time final: 713
+Time final: 718
+Time final: 727
+Time final: 704
+wonderboom Result final: [715, 722, 712, 719, 729, 721, 713, 718, 727, 704] for Args { inner: ["/usr/local/bin/tree", "240", "8", "wonderboom"] } and 100
+Running Configuration: 256 Cores: 2
+Time final: 2783
+Time final: 2450
+Time final: 2415
+Time final: 2436
+Time final: 2410
+Time final: 2445
+Time final: 2409
+Time final: 2441
+Time final: 2427
+Time final: 2440
+wonderboom Result final: [2783, 2450, 2415, 2436, 2410, 2445, 2409, 2441, 2427, 2440] for Args { inner: ["/usr/local/bin/tree", "256", "2", "wonderboom"] } and 3
+Time final: 1554
+Time final: 1555
+Time final: 1530
+Time final: 1534
+Time final: 1564
+Time final: 1549
+Time final: 1532
+Time final: 1517
+Time final: 1552
+Time final: 1526
+wonderboom Result final: [1554, 1555, 1530, 1534, 1564, 1549, 1532, 1517, 1552, 1526] for Args { inner: ["/usr/local/bin/tree", "256", "2", "wonderboom"] } and 10
+Time final: 1213
+Time final: 1216
+Time final: 1202
+Time final: 1232
+Time final: 1220
+Time final: 1224
+Time final: 1221
+Time final: 1199
+Time final: 1200
+Time final: 1216
+wonderboom Result final: [1213, 1216, 1202, 1232, 1220, 1224, 1221, 1199, 1200, 1216] for Args { inner: ["/usr/local/bin/tree", "256", "2", "wonderboom"] } and 100
+Running Configuration: 256 Cores: 4
+Time final: 1648
+Time final: 1621
+Time final: 1614
+Time final: 2746
+Time final: 1638
+Time final: 1628
+Time final: 1630
+Time final: 2743
+Time final: 2807
+Time final: 1603
+wonderboom Result final: [1648, 1621, 1614, 2746, 1638, 1628, 1630, 2743, 2807, 1603] for Args { inner: ["/usr/local/bin/tree", "256", "4", "wonderboom"] } and 3
+Time final: 1202
+Time final: 1199
+Time final: 2331
+Time final: 1172
+Time final: 1186
+Time final: 1194
+Time final: 1183
+Time final: 1194
+Time final: 2191
+Time final: 2344
+wonderboom Result final: [1202, 1199, 2331, 1172, 1186, 1194, 1183, 1194, 2191, 2344] for Args { inner: ["/usr/local/bin/tree", "256", "4", "wonderboom"] } and 10
+Time final: 1001
+Time final: 1009
+Time final: 1946
+Time final: 2130
+Time final: 1008
+Time final: 999
+Time final: 991
+Time final: 996
+Time final: 1003
+Time final: 982
+wonderboom Result final: [1001, 1009, 1946, 2130, 1008, 999, 991, 996, 1003, 982] for Args { inner: ["/usr/local/bin/tree", "256", "4", "wonderboom"] } and 100
+Running Configuration: 256 Cores: 6
+Time final: 1304
+Time final: 2494
+Time final: 2468
+Time final: 2296
+Time final: 1281
+Time final: 2276
+Time final: 2448
+Time final: 2503
+Time final: 2445
+Time final: 1284
+wonderboom Result final: [1304, 2494, 2468, 2296, 1281, 2276, 2448, 2503, 2445, 1284] for Args { inner: ["/usr/local/bin/tree", "256", "6", "wonderboom"] } and 3
+Time final: 960
+Time final: 961
+Time final: 2164
+Time final: 947
+Time final: 976
+Time final: 2134
+Time final: 969
+Time final: 962
+Time final: 965
+Time final: 956
+wonderboom Result final: [960, 961, 2164, 947, 976, 2134, 969, 962, 965, 956] for Args { inner: ["/usr/local/bin/tree", "256", "6", "wonderboom"] } and 10
+Time final: 812
+Time final: 832
+Time final: 1788
+Time final: 831
+Time final: 820
+Time final: 1839
+Time final: 1980
+Time final: 837
+Time final: 2012
+Time final: 2005
+wonderboom Result final: [812, 832, 1788, 831, 820, 1839, 1980, 837, 2012, 2005] for Args { inner: ["/usr/local/bin/tree", "256", "6", "wonderboom"] } and 100
+Running Configuration: 256 Cores: 8
+Time final: 1111
+Time final: 2107
+Time final: 1103
+Time final: 1858
+Time final: 2326
+Time final: 1861
+Time final: 1112
+Time final: 1109
+Time final: 1109
+Time final: 1128
+wonderboom Result final: [1111, 2107, 1103, 1858, 2326, 1861, 1112, 1109, 1109, 1128] for Args { inner: ["/usr/local/bin/tree", "256", "8", "wonderboom"] } and 3
+Time final: 1598
+Time final: 2030
+Time final: 2056
+Time final: 857
+Time final: 840
+Time final: 2060
+Time final: 847
+Time final: 848
+Time final: 844
+Time final: 2051
+wonderboom Result final: [1598, 2030, 2056, 857, 840, 2060, 847, 848, 844, 2051] for Args { inner: ["/usr/local/bin/tree", "256", "8", "wonderboom"] } and 10
+Time final: 1957
+Time final: 749
+Time final: 742
+Time final: 742
+Time final: 743
+Time final: 742
+Time final: 1736
+Time final: 1941
+Time final: 739
+Time final: 748
+wonderboom Result final: [1957, 749, 742, 742, 743, 742, 1736, 1941, 739, 748] for Args { inner: ["/usr/local/bin/tree", "256", "8", "wonderboom"] } and 100
+Running Configuration: 272 Cores: 2
+Time final: 3157
+Time final: 2866
+Time final: 2848
+Time final: 2829
+Time final: 2856
+Time final: 3188
+Time final: 3110
+Time final: 3027
+Time final: 3047
+Time final: 2840
+wonderboom Result final: [3157, 2866, 2848, 2829, 2856, 3188, 3110, 3027, 3047, 2840] for Args { inner: ["/usr/local/bin/tree", "272", "2", "wonderboom"] } and 3
+Time final: 1712
+Time final: 1720
+Time final: 2139
+Time final: 2149
+Time final: 2140
+Time final: 2186
+Time final: 2188
+Time final: 2178
+Time final: 2221
+Time final: 2081
+wonderboom Result final: [1712, 1720, 2139, 2149, 2140, 2186, 2188, 2178, 2221, 2081] for Args { inner: ["/usr/local/bin/tree", "272", "2", "wonderboom"] } and 10
+Time final: 1718
+Time final: 1694
+Time final: 1803
+Time final: 1672
+Time final: 1755
+Time final: 1701
+Time final: 1603
+Time final: 1310
+Time final: 1303
+Time final: 1310
+wonderboom Result final: [1718, 1694, 1803, 1672, 1755, 1701, 1603, 1310, 1303, 1310] for Args { inner: ["/usr/local/bin/tree", "272", "2", "wonderboom"] } and 100
+Running Configuration: 272 Cores: 4
+Time final: 1809
+Time final: 1847
+Time final: 1801
+Time final: 1824
+Time final: 1848
+Time final: 1833
+Time final: 3025
+Time final: 1816
+Time final: 1814
+Time final: 1841
+wonderboom Result final: [1809, 1847, 1801, 1824, 1848, 1833, 3025, 1816, 1814, 1841] for Args { inner: ["/usr/local/bin/tree", "272", "4", "wonderboom"] } and 3
+Time final: 1300
+Time final: 1289
+Time final: 1277
+Time final: 1304
+Time final: 1299
+Time final: 1283
+Time final: 1296
+Time final: 1294
+Time final: 2418
+Time final: 2229
+wonderboom Result final: [1300, 1289, 1277, 1304, 1299, 1283, 1296, 1294, 2418, 2229] for Args { inner: ["/usr/local/bin/tree", "272", "4", "wonderboom"] } and 10
+Time final: 1051
+Time final: 1057
+Time final: 1071
+Time final: 1074
+Time final: 1053
+Time final: 1044
+Time final: 1057
+Time final: 1044
+Time final: 1030
+Time final: 1062
+wonderboom Result final: [1051, 1057, 1071, 1074, 1053, 1044, 1057, 1044, 1030, 1062] for Args { inner: ["/usr/local/bin/tree", "272", "4", "wonderboom"] } and 100
+Running Configuration: 272 Cores: 6
+Time final: 1457
+Time final: 1440
+Time final: 1447
+Time final: 2631
+Time final: 2183
+Time final: 1459
+Time final: 1455
+Time final: 2631
+Time final: 2623
+Time final: 2642
+wonderboom Result final: [1457, 1440, 1447, 2631, 2183, 1459, 1455, 2631, 2623, 2642] for Args { inner: ["/usr/local/bin/tree", "272", "6", "wonderboom"] } and 3
+Time final: 2201
+Time final: 2206
+Time final: 1026
+Time final: 2218
+Time final: 2194
+Time final: 1018
+Time final: 1013
+Time final: 1019
+Time final: 2206
+Time final: 2029
+wonderboom Result final: [2201, 2206, 1026, 2218, 2194, 1018, 1013, 1019, 2206, 2029] for Args { inner: ["/usr/local/bin/tree", "272", "6", "wonderboom"] } and 10
+Time final: 872
+Time final: 846
+Time final: 865
+Time final: 852
+Time final: 1599
+Time final: 869
+Time final: 1624
+Time final: 880
+Time final: 848
+Time final: 1822
+wonderboom Result final: [872, 846, 865, 852, 1599, 869, 1624, 880, 848, 1822] for Args { inner: ["/usr/local/bin/tree", "272", "6", "wonderboom"] } and 100
+Running Configuration: 272 Cores: 8
+Time final: 2250
+Time final: 2397
+Time final: 1811
+Time final: 2406
+Time final: 1227
+Time final: 2409
+Time final: 1222
+Time final: 2423
+Time final: 2421
+Time final: 2440
+wonderboom Result final: [2250, 2397, 1811, 2406, 1227, 2409, 1222, 2423, 2421, 2440] for Args { inner: ["/usr/local/bin/tree", "272", "8", "wonderboom"] } and 3
+Time final: 909
+Time final: 1908
+Time final: 915
+Time final: 1896
+Time final: 2074
+Time final: 912
+Time final: 907
+Time final: 902
+Time final: 2092
+Time final: 907
+wonderboom Result final: [909, 1908, 915, 1896, 2074, 912, 907, 902, 2092, 907] for Args { inner: ["/usr/local/bin/tree", "272", "8", "wonderboom"] } and 10
+Time final: 1962
+Time final: 801
+Time final: 1322
+Time final: 1955
+Time final: 784
+Time final: 1762
+Time final: 794
+Time final: 1949
+Time final: 776
+Time final: 1971
+wonderboom Result final: [1962, 801, 1322, 1955, 784, 1762, 794, 1949, 776, 1971] for Args { inner: ["/usr/local/bin/tree", "272", "8", "wonderboom"] } and 100
+Running Configuration: 288 Cores: 2
+Time final: 3878
+Time final: 3556
+Time final: 3663
+Time final: 3751
+Time final: 4367
+Time final: 4057
+Time final: 3591
+Time final: 3640
+Time final: 3684
+Time final: 3532
+wonderboom Result final: [3878, 3556, 3663, 3751, 4367, 4057, 3591, 3640, 3684, 3532] for Args { inner: ["/usr/local/bin/tree", "288", "2", "wonderboom"] } and 3
+Time final: 2173
+Time final: 2362
+Time final: 2585
+Time final: 2509
+Time final: 2355
+Time final: 2368
+Time final: 2157
+Time final: 2447
+Time final: 2432
+Time final: 2977
+wonderboom Result final: [2173, 2362, 2585, 2509, 2355, 2368, 2157, 2447, 2432, 2977] for Args { inner: ["/usr/local/bin/tree", "288", "2", "wonderboom"] } and 10
+Time final: 1907
+Time final: 2034
+Time final: 1885
+Time final: 1735
+Time final: 1736
+Time final: 1710
+Time final: 1822
+Time final: 1920
+Time final: 1730
+Time final: 1729
+wonderboom Result final: [1907, 2034, 1885, 1735, 1736, 1710, 1822, 1920, 1730, 1729] for Args { inner: ["/usr/local/bin/tree", "288", "2", "wonderboom"] } and 100
+Running Configuration: 288 Cores: 4
+Time final: 2078
+Time final: 2091
+Time final: 2069
+Time final: 2778
+Time final: 2097
+Time final: 2126
+Time final: 3213
+Time final: 2104
+Time final: 2091
+Time final: 2079
+wonderboom Result final: [2078, 2091, 2069, 2778, 2097, 2126, 3213, 2104, 2091, 2079] for Args { inner: ["/usr/local/bin/tree", "288", "4", "wonderboom"] } and 3
+Time final: 1397
+Time final: 1409
+Time final: 2337
+Time final: 2529
+Time final: 1393
+Time final: 1416
+Time final: 2545
+Time final: 1393
+Time final: 2114
+Time final: 1409
+wonderboom Result final: [1397, 1409, 2337, 2529, 1393, 1416, 2545, 1393, 2114, 1409] for Args { inner: ["/usr/local/bin/tree", "288", "4", "wonderboom"] } and 10
+Time final: 2045
+Time final: 1823
+Time final: 1104
+Time final: 2065
+Time final: 1104
+Time final: 1108
+Time final: 1137
+Time final: 2266
+Time final: 2203
+Time final: 2214
+wonderboom Result final: [2045, 1823, 1104, 2065, 1104, 1108, 1137, 2266, 2203, 2214] for Args { inner: ["/usr/local/bin/tree", "288", "4", "wonderboom"] } and 100
+Running Configuration: 288 Cores: 6
+Time final: 1630
+Time final: 1637
+Time final: 1623
+Time final: 1634
+Time final: 2784
+Time final: 1620
+Time final: 2789
+Time final: 1633
+Time final: 1630
+Time final: 1619
+wonderboom Result final: [1630, 1637, 1623, 1634, 2784, 1620, 2789, 1633, 1630, 1619] for Args { inner: ["/usr/local/bin/tree", "288", "6", "wonderboom"] } and 3
+Time final: 1123
+Time final: 2274
+Time final: 1107
+Time final: 2308
+Time final: 2320
+Time final: 1123
+Time final: 2061
+Time final: 2082
+Time final: 1130
+Time final: 1112
+wonderboom Result final: [1123, 2274, 1107, 2308, 2320, 1123, 2061, 2082, 1130, 1112] for Args { inner: ["/usr/local/bin/tree", "288", "6", "wonderboom"] } and 10
+Time final: 1864
+Time final: 899
+Time final: 904
+Time final: 2081
+Time final: 909
+Time final: 893
+Time final: 2055
+Time final: 2101
+Time final: 1876
+Time final: 910
+wonderboom Result final: [1864, 899, 904, 2081, 909, 893, 2055, 2101, 1876, 910] for Args { inner: ["/usr/local/bin/tree", "288", "6", "wonderboom"] } and 100
+Running Configuration: 288 Cores: 8
+Time final: 2551
+Time final: 1383
+Time final: 2598
+Time final: 1394
+Time final: 2560
+Time final: 1376
+Time final: 1377
+Time final: 1384
+Time final: 2569
+Time final: 2548
+wonderboom Result final: [2551, 1383, 2598, 1394, 2560, 1376, 1377, 1384, 2569, 2548] for Args { inner: ["/usr/local/bin/tree", "288", "8", "wonderboom"] } and 3
+Time final: 2175
+Time final: 973
+Time final: 1971
+Time final: 2147
+Time final: 2147
+Time final: 2153
+Time final: 1947
+Time final: 2132
+Time final: 2168
+Time final: 989
+wonderboom Result final: [2175, 973, 1971, 2147, 2147, 2153, 1947, 2132, 2168, 989] for Args { inner: ["/usr/local/bin/tree", "288", "8", "wonderboom"] } and 10
+Time final: 821
+Time final: 2017
+Time final: 806
+Time final: 2012
+Time final: 802
+Time final: 1996
+Time final: 2006
+Time final: 802
+Time final: 817
+Time final: 1572
+wonderboom Result final: [821, 2017, 806, 2012, 802, 1996, 2006, 802, 817, 1572] for Args { inner: ["/usr/local/bin/tree", "288", "8", "wonderboom"] } and 100
+Running Configuration: 304 Cores: 2
+Time final: 4452
+Time final: 4416
+Time final: 4351
+Time final: 4290
+Time final: 4218
+Time final: 4254
+Time final: 4219
+Time final: 4126
+Time final: 3872
+Time final: 3873
+wonderboom Result final: [4452, 4416, 4351, 4290, 4218, 4254, 4219, 4126, 3872, 3873] for Args { inner: ["/usr/local/bin/tree", "304", "2", "wonderboom"] } and 3
+Time final: 2139
+Time final: 2130
+Time final: 2140
+Time final: 2126
+Time final: 2106
+Time final: 2142
+Time final: 2161
+Time final: 2122
+Time final: 2120
+Time final: 2114
+wonderboom Result final: [2139, 2130, 2140, 2126, 2106, 2142, 2161, 2122, 2120, 2114] for Args { inner: ["/usr/local/bin/tree", "304", "2", "wonderboom"] } and 10
+Time final: 1494
+Time final: 1473
+Time final: 1468
+Time final: 1607
+Time final: 1681
+Time final: 1870
+Time final: 1942
+Time final: 1857
+Time final: 1835
+Time final: 1968
+wonderboom Result final: [1494, 1473, 1468, 1607, 1681, 1870, 1942, 1857, 1835, 1968] for Args { inner: ["/usr/local/bin/tree", "304", "2", "wonderboom"] } and 100
+Running Configuration: 304 Cores: 4
+Time final: 2358
+Time final: 2356
+Time final: 2361
+Time final: 3301
+Time final: 2363
+Time final: 2349
+Time final: 2352
+Time final: 2387
+Time final: 2344
+Time final: 2360
+wonderboom Result final: [2358, 2356, 2361, 3301, 2363, 2349, 2352, 2387, 2344, 2360] for Args { inner: ["/usr/local/bin/tree", "304", "4", "wonderboom"] } and 3
+Time final: 2657
+Time final: 1559
+Time final: 1495
+Time final: 1558
+Time final: 1533
+Time final: 2674
+Time final: 1529
+Time final: 1547
+Time final: 1507
+Time final: 1532
+wonderboom Result final: [2657, 1559, 1495, 1558, 1533, 2674, 1529, 1547, 1507, 1532] for Args { inner: ["/usr/local/bin/tree", "304", "4", "wonderboom"] } and 10
+Time final: 2277
+Time final: 1196
+Time final: 2352
+Time final: 1192
+Time final: 2295
+Time final: 1190
+Time final: 2300
+Time final: 2123
+Time final: 2317
+Time final: 1177
+wonderboom Result final: [2277, 1196, 2352, 1192, 2295, 1190, 2300, 2123, 2317, 1177] for Args { inner: ["/usr/local/bin/tree", "304", "4", "wonderboom"] } and 100
+Running Configuration: 304 Cores: 6
+Time final: 1825
+Time final: 1856
+Time final: 2994
+Time final: 1828
+Time final: 1841
+Time final: 2975
+Time final: 1826
+Time final: 3034
+Time final: 2961
+Time final: 1820
+wonderboom Result final: [1825, 1856, 2994, 1828, 1841, 2975, 1826, 3034, 2961, 1820] for Args { inner: ["/usr/local/bin/tree", "304", "6", "wonderboom"] } and 3
+Time final: 1210
+Time final: 1250
+Time final: 1223
+Time final: 2204
+Time final: 2180
+Time final: 1743
+Time final: 1224
+Time final: 1199
+Time final: 1214
+Time final: 1223
+wonderboom Result final: [1210, 1250, 1223, 2204, 2180, 1743, 1224, 1199, 1214, 1223] for Args { inner: ["/usr/local/bin/tree", "304", "6", "wonderboom"] } and 10
+Time final: 967
+Time final: 1933
+Time final: 944
+Time final: 950
+Time final: 956
+Time final: 1907
+Time final: 971
+Time final: 2106
+Time final: 972
+Time final: 958
+wonderboom Result final: [967, 1933, 944, 950, 956, 1907, 971, 2106, 972, 958] for Args { inner: ["/usr/local/bin/tree", "304", "6", "wonderboom"] } and 100
+Running Configuration: 304 Cores: 8
+Time final: 1548
+Time final: 2719
+Time final: 2540
+Time final: 2714
+Time final: 1549
+Time final: 1565
+Time final: 2718
+Time final: 2727
+Time final: 2753
+Time final: 2731
+wonderboom Result final: [1548, 2719, 2540, 2714, 1549, 1565, 2718, 2727, 2753, 2731] for Args { inner: ["/usr/local/bin/tree", "304", "8", "wonderboom"] } and 3
+Time final: 2221
+Time final: 2038
+Time final: 1057
+Time final: 2235
+Time final: 1042
+Time final: 2226
+Time final: 2235
+Time final: 2056
+Time final: 2255
+Time final: 2018
+wonderboom Result final: [2221, 2038, 1057, 2235, 1042, 2226, 2235, 2056, 2255, 2018] for Args { inner: ["/usr/local/bin/tree", "304", "8", "wonderboom"] } and 10
+Time final: 855
+Time final: 2069
+Time final: 860
+Time final: 2025
+Time final: 2071
+Time final: 1996
+Time final: 2026
+Time final: 858
+Time final: 1824
+Time final: 847
+wonderboom Result final: [855, 2069, 860, 2025, 2071, 1996, 2026, 858, 1824, 847] for Args { inner: ["/usr/local/bin/tree", "304", "8", "wonderboom"] } and 100
+Running Configuration: 320 Cores: 2
+Time final: 5050
+Time final: 5049
+Time final: 4748
+Time final: 5348
+Time final: 5047
+Time final: 5005
+Time final: 4853
+Time final: 4498
+Time final: 4432
+Time final: 4490
+wonderboom Result final: [5050, 5049, 4748, 5348, 5047, 5005, 4853, 4498, 4432, 4490] for Args { inner: ["/usr/local/bin/tree", "320", "2", "wonderboom"] } and 3
+Time final: 2434
+Time final: 2373
+Time final: 2421
+Time final: 2392
+Time final: 2394
+Time final: 2403
+Time final: 2393
+Time final: 2406
+Time final: 2407
+Time final: 2379
+wonderboom Result final: [2434, 2373, 2421, 2392, 2394, 2403, 2393, 2406, 2407, 2379] for Args { inner: ["/usr/local/bin/tree", "320", "2", "wonderboom"] } and 10
+Time final: 1604
+Time final: 1594
+Time final: 1617
+Time final: 1592
+Time final: 1609
+Time final: 1593
+Time final: 1598
+Time final: 1581
+Time final: 1580
+Time final: 1578
+wonderboom Result final: [1604, 1594, 1617, 1592, 1609, 1593, 1598, 1581, 1580, 1578] for Args { inner: ["/usr/local/bin/tree", "320", "2", "wonderboom"] } and 100
+Running Configuration: 320 Cores: 4
+Time final: 3823
+Time final: 2742
+Time final: 3599
+Time final: 3773
+Time final: 3827
+Time final: 2666
+Time final: 2689
+Time final: 3828
+Time final: 2687
+Time final: 2674
+wonderboom Result final: [3823, 2742, 3599, 3773, 3827, 2666, 2689, 3828, 2687, 2674] for Args { inner: ["/usr/local/bin/tree", "320", "4", "wonderboom"] } and 3
+Time final: 2765
+Time final: 1708
+Time final: 1661
+Time final: 2779
+Time final: 1673
+Time final: 1720
+Time final: 2806
+Time final: 2812
+Time final: 2568
+Time final: 2581
+wonderboom Result final: [2765, 1708, 1661, 2779, 1673, 1720, 2806, 2812, 2568, 2581] for Args { inner: ["/usr/local/bin/tree", "320", "4", "wonderboom"] } and 10
+Time final: 1275
+Time final: 2347
+Time final: 2385
+Time final: 2146
+Time final: 1259
+Time final: 1238
+Time final: 1262
+Time final: 2402
+Time final: 2388
+Time final: 2162
+wonderboom Result final: [1275, 2347, 2385, 2146, 1259, 1238, 1262, 2402, 2388, 2162] for Args { inner: ["/usr/local/bin/tree", "320", "4", "wonderboom"] } and 100
+Running Configuration: 320 Cores: 6
+Time final: 3239
+Time final: 2063
+Time final: 3260
+Time final: 3240
+Time final: 3224
+Time final: 3256
+Time final: 3207
+Time final: 3227
+Time final: 2073
+Time final: 2085
+wonderboom Result final: [3239, 2063, 3260, 3240, 3224, 3256, 3207, 3227, 2073, 2085] for Args { inner: ["/usr/local/bin/tree", "320", "6", "wonderboom"] } and 3
+Time final: 2282
+Time final: 2297
+Time final: 1327
+Time final: 2505
+Time final: 2455
+Time final: 2444
+Time final: 1320
+Time final: 1317
+Time final: 1338
+Time final: 2484
+wonderboom Result final: [2282, 2297, 1327, 2505, 2455, 2444, 1320, 1317, 1338, 2484] for Args { inner: ["/usr/local/bin/tree", "320", "6", "wonderboom"] } and 10
+Time final: 1012
+Time final: 2179
+Time final: 2206
+Time final: 2171
+Time final: 1011
+Time final: 2182
+Time final: 2135
+Time final: 2201
+Time final: 2215
+Time final: 1006
+wonderboom Result final: [1012, 2179, 2206, 2171, 1011, 2182, 2135, 2201, 2215, 1006] for Args { inner: ["/usr/local/bin/tree", "320", "6", "wonderboom"] } and 100
+Running Configuration: 320 Cores: 8
+Time final: 2973
+Time final: 1735
+Time final: 1753
+Time final: 2938
+Time final: 2935
+Time final: 1745
+Time final: 2965
+Time final: 2950
+Time final: 2952
+Time final: 1756
+wonderboom Result final: [2973, 1735, 1753, 2938, 2935, 1745, 2965, 2950, 2952, 1756] for Args { inner: ["/usr/local/bin/tree", "320", "8", "wonderboom"] } and 3
+Time final: 2296
+Time final: 2138
+Time final: 2292
+Time final: 2130
+Time final: 2315
+Time final: 2336
+Time final: 2287
+Time final: 2331
+Time final: 2136
+Time final: 2307
+wonderboom Result final: [2296, 2138, 2292, 2130, 2315, 2336, 2287, 2331, 2136, 2307] for Args { inner: ["/usr/local/bin/tree", "320", "8", "wonderboom"] } and 10
+Time final: 2044
+Time final: 905
+Time final: 883
+Time final: 923
+Time final: 893
+Time final: 1903
+Time final: 2128
+Time final: 902
+Time final: 2119
+Time final: 2050
+wonderboom Result final: [2044, 905, 883, 923, 893, 1903, 2128, 902, 2119, 2050] for Args { inner: ["/usr/local/bin/tree", "320", "8", "wonderboom"] } and 100
+Running Configuration: 224 Cores: 2
+Time final: 2879
+Time final: 2905
+Time final: 2959
+Time final: 2466
+Time final: 2349
+Time final: 2514
+Time final: 2750
+Time final: 2634
+Time final: 2412
+Time final: 2351
+horn Result final: [2879, 2905, 2959, 2466, 2349, 2514, 2750, 2634, 2412, 2351] for Args { inner: ["/usr/local/bin/tree", "224", "2", "horn"] } and 3
+Time final: 1638
+Time final: 1711
+Time final: 1654
+Time final: 1733
+Time final: 1535
+Time final: 1628
+Time final: 1776
+Time final: 1678
+Time final: 1572
+Time final: 1722
+horn Result final: [1638, 1711, 1654, 1733, 1535, 1628, 1776, 1678, 1572, 1722] for Args { inner: ["/usr/local/bin/tree", "224", "2", "horn"] } and 10
+Time final: 1452
+Time final: 1467
+Time final: 1463
+Time final: 1420
+Time final: 1233
+Time final: 1107
+Time final: 1111
+Time final: 1102
+Time final: 1318
+Time final: 1520
+horn Result final: [1452, 1467, 1463, 1420, 1233, 1107, 1111, 1102, 1318, 1520] for Args { inner: ["/usr/local/bin/tree", "224", "2", "horn"] } and 100
+Running Configuration: 224 Cores: 4
+Time final: 1503
+Time final: 1459
+Time final: 1462
+Time final: 1444
+Time final: 1512
+Time final: 1426
+Time final: 1457
+Time final: 1456
+Time final: 1441
+Time final: 1449
+horn Result final: [1503, 1459, 1462, 1444, 1512, 1426, 1457, 1456, 1441, 1449] for Args { inner: ["/usr/local/bin/tree", "224", "4", "horn"] } and 3
+Time final: 1076
+Time final: 1081
+Time final: 1123
+Time final: 1103
+Time final: 1081
+Time final: 1105
+Time final: 1095
+Time final: 1068
+Time final: 1099
+Time final: 1114
+horn Result final: [1076, 1081, 1123, 1103, 1081, 1105, 1095, 1068, 1099, 1114] for Args { inner: ["/usr/local/bin/tree", "224", "4", "horn"] } and 10
+Time final: 942
+Time final: 932
+Time final: 934
+Time final: 940
+Time final: 927
+Time final: 953
+Time final: 941
+Time final: 940
+Time final: 942
+Time final: 1677
+horn Result final: [942, 932, 934, 940, 927, 953, 941, 940, 942, 1677] for Args { inner: ["/usr/local/bin/tree", "224", "4", "horn"] } and 100
+Running Configuration: 224 Cores: 6
+Time final: 1214
+Time final: 1192
+Time final: 1218
+Time final: 2418
+Time final: 1206
+Time final: 1191
+Time final: 1214
+Time final: 1215
+Time final: 1201
+Time final: 1217
+horn Result final: [1214, 1192, 1218, 2418, 1206, 1191, 1214, 1215, 1201, 1217] for Args { inner: ["/usr/local/bin/tree", "224", "6", "horn"] } and 3
+Time final: 895
+Time final: 1662
+Time final: 896
+Time final: 896
+Time final: 1907
+Time final: 900
+Time final: 888
+Time final: 898
+Time final: 2071
+Time final: 900
+horn Result final: [895, 1662, 896, 896, 1907, 900, 888, 898, 2071, 900] for Args { inner: ["/usr/local/bin/tree", "224", "6", "horn"] } and 10
+Time final: 780
+Time final: 773
+Time final: 777
+Time final: 788
+Time final: 776
+Time final: 773
+Time final: 778
+Time final: 794
+Time final: 787
+Time final: 781
+horn Result final: [780, 773, 777, 788, 776, 773, 778, 794, 787, 781] for Args { inner: ["/usr/local/bin/tree", "224", "6", "horn"] } and 100
+Running Configuration: 224 Cores: 8
+Time final: 2247
+Time final: 2243
+Time final: 1041
+Time final: 1040
+Time final: 1036
+Time final: 1032
+Time final: 1039
+Time final: 1039
+Time final: 1044
+Time final: 2233
+horn Result final: [2247, 2243, 1041, 1040, 1036, 1032, 1039, 1039, 1044, 2233] for Args { inner: ["/usr/local/bin/tree", "224", "8", "horn"] } and 3
+Time final: 810
+Time final: 798
+Time final: 798
+Time final: 814
+Time final: 809
+Time final: 799
+Time final: 814
+Time final: 818
+Time final: 820
+Time final: 1833
+horn Result final: [810, 798, 798, 814, 809, 799, 814, 818, 820, 1833] for Args { inner: ["/usr/local/bin/tree", "224", "8", "horn"] } and 10
+Time final: 713
+Time final: 721
+Time final: 712
+Time final: 719
+Time final: 713
+Time final: 720
+Time final: 704
+Time final: 716
+Time final: 702
+Time final: 711
+horn Result final: [713, 721, 712, 719, 713, 720, 704, 716, 702, 711] for Args { inner: ["/usr/local/bin/tree", "224", "8", "horn"] } and 100
+Running Configuration: 240 Cores: 2
+Time final: 3631
+Time final: 3099
+Time final: 3063
+Time final: 2817
+Time final: 2705
+Time final: 2709
+Time final: 2647
+Time final: 2439
+Time final: 2457
+Time final: 2416
+horn Result final: [3631, 3099, 3063, 2817, 2705, 2709, 2647, 2439, 2457, 2416] for Args { inner: ["/usr/local/bin/tree", "240", "2", "horn"] } and 3
+Time final: 1770
+Time final: 1782
+Time final: 1646
+Time final: 1812
+Time final: 1612
+Time final: 1509
+Time final: 1508
+Time final: 1491
+Time final: 1516
+Time final: 1516
+horn Result final: [1770, 1782, 1646, 1812, 1612, 1509, 1508, 1491, 1516, 1516] for Args { inner: ["/usr/local/bin/tree", "240", "2", "horn"] } and 10
+Time final: 1175
+Time final: 1188
+Time final: 1198
+Time final: 1172
+Time final: 1214
+Time final: 1182
+Time final: 1193
+Time final: 1178
+Time final: 1214
+Time final: 1193
+horn Result final: [1175, 1188, 1198, 1172, 1214, 1182, 1193, 1178, 1214, 1193] for Args { inner: ["/usr/local/bin/tree", "240", "2", "horn"] } and 100
+Running Configuration: 240 Cores: 4
+Time final: 1742
+Time final: 2751
+Time final: 1663
+Time final: 1646
+Time final: 1668
+Time final: 1620
+Time final: 1642
+Time final: 1654
+Time final: 2832
+Time final: 1649
+horn Result final: [1742, 2751, 1663, 1646, 1668, 1620, 1642, 1654, 2832, 1649] for Args { inner: ["/usr/local/bin/tree", "240", "4", "horn"] } and 3
+Time final: 1184
+Time final: 1181
+Time final: 1185
+Time final: 1193
+Time final: 1211
+Time final: 1210
+Time final: 1173
+Time final: 1179
+Time final: 1209
+Time final: 1184
+horn Result final: [1184, 1181, 1185, 1193, 1211, 1210, 1173, 1179, 1209, 1184] for Args { inner: ["/usr/local/bin/tree", "240", "4", "horn"] } and 10
+Time final: 1005
+Time final: 986
+Time final: 997
+Time final: 980
+Time final: 1000
+Time final: 979
+Time final: 976
+Time final: 984
+Time final: 995
+Time final: 966
+horn Result final: [1005, 986, 997, 980, 1000, 979, 976, 984, 995, 966] for Args { inner: ["/usr/local/bin/tree", "240", "4", "horn"] } and 100
+Running Configuration: 240 Cores: 6
+Time final: 2573
+Time final: 1356
+Time final: 1360
+Time final: 1372
+Time final: 2569
+Time final: 1370
+Time final: 1354
+Time final: 1377
+Time final: 2577
+Time final: 1384
+horn Result final: [2573, 1356, 1360, 1372, 2569, 1370, 1354, 1377, 2577, 1384] for Args { inner: ["/usr/local/bin/tree", "240", "6", "horn"] } and 3
+Time final: 968
+Time final: 979
+Time final: 973
+Time final: 2132
+Time final: 983
+Time final: 2181
+Time final: 973
+Time final: 2161
+Time final: 964
+Time final: 975
+horn Result final: [968, 979, 973, 2132, 983, 2181, 973, 2161, 964, 975] for Args { inner: ["/usr/local/bin/tree", "240", "6", "horn"] } and 10
+Time final: 828
+Time final: 1980
+Time final: 812
+Time final: 809
+Time final: 824
+Time final: 829
+Time final: 1571
+Time final: 1822
+Time final: 1967
+Time final: 799
+horn Result final: [828, 1980, 812, 809, 824, 829, 1571, 1822, 1967, 799] for Args { inner: ["/usr/local/bin/tree", "240", "6", "horn"] } and 100
+Running Configuration: 240 Cores: 8
+Time final: 1171
+Time final: 1166
+Time final: 1169
+Time final: 2397
+Time final: 1168
+Time final: 2385
+Time final: 1162
+Time final: 2334
+Time final: 1175
+Time final: 2392
+horn Result final: [1171, 1166, 1169, 2397, 1168, 2385, 1162, 2334, 1175, 2392] for Args { inner: ["/usr/local/bin/tree", "240", "8", "horn"] } and 3
+Time final: 864
+Time final: 865
+Time final: 874
+Time final: 860
+Time final: 866
+Time final: 1881
+Time final: 1847
+Time final: 859
+Time final: 856
+Time final: 2042
+horn Result final: [864, 865, 874, 860, 866, 1881, 1847, 859, 856, 2042] for Args { inner: ["/usr/local/bin/tree", "240", "8", "horn"] } and 10
+Time final: 747
+Time final: 748
+Time final: 740
+Time final: 745
+Time final: 746
+Time final: 736
+Time final: 1938
+Time final: 742
+Time final: 739
+Time final: 743
+horn Result final: [747, 748, 740, 745, 746, 736, 1938, 742, 739, 743] for Args { inner: ["/usr/local/bin/tree", "240", "8", "horn"] } and 100
+Running Configuration: 256 Cores: 2
+Time final: 3636
+Time final: 3088
+Time final: 3235
+Time final: 3245
+Time final: 3286
+Time final: 3133
+Time final: 3209
+Time final: 3308
+Time final: 3182
+Time final: 3196
+horn Result final: [3636, 3088, 3235, 3245, 3286, 3133, 3209, 3308, 3182, 3196] for Args { inner: ["/usr/local/bin/tree", "256", "2", "horn"] } and 3
+Time final: 2015
+Time final: 1712
+Time final: 1691
+Time final: 1709
+Time final: 1713
+Time final: 1705
+Time final: 1681
+Time final: 1716
+Time final: 1701
+Time final: 1711
+horn Result final: [2015, 1712, 1691, 1709, 1713, 1705, 1681, 1716, 1701, 1711] for Args { inner: ["/usr/local/bin/tree", "256", "2", "horn"] } and 10
+Time final: 1263
+Time final: 1274
+Time final: 1258
+Time final: 1438
+Time final: 1681
+Time final: 1500
+Time final: 1645
+Time final: 1641
+Time final: 1637
+Time final: 1698
+horn Result final: [1263, 1274, 1258, 1438, 1681, 1500, 1645, 1641, 1637, 1698] for Args { inner: ["/usr/local/bin/tree", "256", "2", "horn"] } and 100
+Running Configuration: 256 Cores: 4
+Time final: 1891
+Time final: 1886
+Time final: 1847
+Time final: 1871
+Time final: 1870
+Time final: 1884
+Time final: 1988
+Time final: 1848
+Time final: 1848
+Time final: 2836
+horn Result final: [1891, 1886, 1847, 1871, 1870, 1884, 1988, 1848, 1848, 2836] for Args { inner: ["/usr/local/bin/tree", "256", "4", "horn"] } and 3
+Time final: 2395
+Time final: 1275
+Time final: 1267
+Time final: 1306
+Time final: 1282
+Time final: 1297
+Time final: 1280
+Time final: 2393
+Time final: 2218
+Time final: 1266
+horn Result final: [2395, 1275, 1267, 1306, 1282, 1297, 1280, 2393, 2218, 1266] for Args { inner: ["/usr/local/bin/tree", "256", "4", "horn"] } and 10
+Time final: 1044
+Time final: 1026
+Time final: 1043
+Time final: 1024
+Time final: 1045
+Time final: 1013
+Time final: 1019
+Time final: 1050
+Time final: 2027
+Time final: 1029
+horn Result final: [1044, 1026, 1043, 1024, 1045, 1013, 1019, 1050, 2027, 1029] for Args { inner: ["/usr/local/bin/tree", "256", "4", "horn"] } and 100
+Running Configuration: 256 Cores: 6
+Time final: 2697
+Time final: 1557
+Time final: 1559
+Time final: 2571
+Time final: 1517
+Time final: 2704
+Time final: 1548
+Time final: 1530
+Time final: 2723
+Time final: 2080
+horn Result final: [2697, 1557, 1559, 2571, 1517, 2704, 1548, 1530, 2723, 2080] for Args { inner: ["/usr/local/bin/tree", "256", "6", "horn"] } and 3
+Time final: 1061
+Time final: 1052
+Time final: 2266
+Time final: 1060
+Time final: 1782
+Time final: 1043
+Time final: 1048
+Time final: 2237
+Time final: 1055
+Time final: 1062
+horn Result final: [1061, 1052, 2266, 1060, 1782, 1043, 1048, 2237, 1055, 1062] for Args { inner: ["/usr/local/bin/tree", "256", "6", "horn"] } and 10
+Time final: 874
+Time final: 1592
+Time final: 846
+Time final: 851
+Time final: 855
+Time final: 862
+Time final: 842
+Time final: 861
+Time final: 1602
+Time final: 855
+horn Result final: [874, 1592, 846, 851, 855, 862, 842, 861, 1602, 855] for Args { inner: ["/usr/local/bin/tree", "256", "6", "horn"] } and 100
+Running Configuration: 256 Cores: 8
+Time final: 2491
+Time final: 1325
+Time final: 2474
+Time final: 2323
+Time final: 1302
+Time final: 2321
+Time final: 1294
+Time final: 1310
+Time final: 2060
+Time final: 2487
+horn Result final: [2491, 1325, 2474, 2323, 1302, 2321, 1294, 1310, 2060, 2487] for Args { inner: ["/usr/local/bin/tree", "256", "8", "horn"] } and 3
+Time final: 2133
+Time final: 919
+Time final: 924
+Time final: 927
+Time final: 933
+Time final: 922
+Time final: 2114
+Time final: 2141
+Time final: 932
+Time final: 1894
+horn Result final: [2133, 919, 924, 927, 933, 922, 2114, 2141, 932, 1894] for Args { inner: ["/usr/local/bin/tree", "256", "8", "horn"] } and 10
+Time final: 1968
+Time final: 786
+Time final: 1987
+Time final: 782
+Time final: 787
+Time final: 778
+Time final: 1993
+Time final: 781
+Time final: 797
+Time final: 780
+horn Result final: [1968, 786, 1987, 782, 787, 778, 1993, 781, 797, 780] for Args { inner: ["/usr/local/bin/tree", "256", "8", "horn"] } and 100
+Running Configuration: 272 Cores: 2
+Time final: 3848
+Time final: 3738
+Time final: 3670
+Time final: 3729
+Time final: 3687
+Time final: 3850
+Time final: 3624
+Time final: 4031
+Time final: 5026
+Time final: 4230
+horn Result final: [3848, 3738, 3670, 3729, 3687, 3850, 3624, 4031, 5026, 4230] for Args { inner: ["/usr/local/bin/tree", "272", "2", "horn"] } and 3
+Time final: 2300
+Time final: 2689
+Time final: 2214
+Time final: 2308
+Time final: 2375
+Time final: 2323
+Time final: 2350
+Time final: 1898
+Time final: 1905
+Time final: 1896
+horn Result final: [2300, 2689, 2214, 2308, 2375, 2323, 2350, 1898, 1905, 1896] for Args { inner: ["/usr/local/bin/tree", "272", "2", "horn"] } and 10
+Time final: 1627
+Time final: 1665
+Time final: 1675
+Time final: 1576
+Time final: 1740
+Time final: 1698
+Time final: 1660
+Time final: 1727
+Time final: 1769
+Time final: 1726
+horn Result final: [1627, 1665, 1675, 1576, 1740, 1698, 1660, 1727, 1769, 1726] for Args { inner: ["/usr/local/bin/tree", "272", "2", "horn"] } and 100
+Running Configuration: 272 Cores: 4
+Time final: 3447
+Time final: 2144
+Time final: 2146
+Time final: 2137
+Time final: 2141
+Time final: 2136
+Time final: 2137
+Time final: 2163
+Time final: 2123
+Time final: 2130
+horn Result final: [3447, 2144, 2146, 2137, 2141, 2136, 2137, 2163, 2123, 2130] for Args { inner: ["/usr/local/bin/tree", "272", "4", "horn"] } and 3
+Time final: 2118
+Time final: 1395
+Time final: 1415
+Time final: 1403
+Time final: 2553
+Time final: 1403
+Time final: 1401
+Time final: 1411
+Time final: 1436
+Time final: 1407
+horn Result final: [2118, 1395, 1415, 1403, 2553, 1403, 1401, 1411, 1436, 1407] for Args { inner: ["/usr/local/bin/tree", "272", "4", "horn"] } and 10
+Time final: 2220
+Time final: 1096
+Time final: 1093
+Time final: 1082
+Time final: 1079
+Time final: 1100
+Time final: 1099
+Time final: 1084
+Time final: 2235
+Time final: 1096
+horn Result final: [2220, 1096, 1093, 1082, 1079, 1100, 1099, 1084, 2235, 1096] for Args { inner: ["/usr/local/bin/tree", "272", "4", "horn"] } and 100
+Running Configuration: 272 Cores: 6
+Time final: 1754
+Time final: 2953
+Time final: 1763
+Time final: 1757
+Time final: 1748
+Time final: 1752
+Time final: 1764
+Time final: 2765
+Time final: 1771
+Time final: 1754
+horn Result final: [1754, 2953, 1763, 1757, 1748, 1752, 1764, 2765, 1771, 1754] for Args { inner: ["/usr/local/bin/tree", "272", "6", "horn"] } and 3
+Time final: 1142
+Time final: 1145
+Time final: 1156
+Time final: 1171
+Time final: 1169
+Time final: 1156
+Time final: 1161
+Time final: 1144
+Time final: 1151
+Time final: 1148
+horn Result final: [1142, 1145, 1156, 1171, 1169, 1156, 1161, 1144, 1151, 1148] for Args { inner: ["/usr/local/bin/tree", "272", "6", "horn"] } and 10
+Time final: 2093
+Time final: 2065
+Time final: 885
+Time final: 908
+Time final: 900
+Time final: 899
+Time final: 2067
+Time final: 903
+Time final: 904
+Time final: 881
+horn Result final: [2093, 2065, 885, 908, 900, 899, 2067, 903, 904, 881] for Args { inner: ["/usr/local/bin/tree", "272", "6", "horn"] } and 100
+Running Configuration: 272 Cores: 8
+Time final: 2681
+Time final: 1484
+Time final: 1483
+Time final: 2666
+Time final: 1497
+Time final: 1497
+Time final: 1481
+Time final: 2686
+Time final: 2652
+Time final: 2448
+horn Result final: [2681, 1484, 1483, 2666, 1497, 1497, 1481, 2686, 2652, 2448] for Args { inner: ["/usr/local/bin/tree", "272", "8", "horn"] } and 3
+Time final: 1013
+Time final: 2171
+Time final: 2208
+Time final: 1005
+Time final: 2172
+Time final: 2204
+Time final: 996
+Time final: 2002
+Time final: 2197
+Time final: 994
+horn Result final: [1013, 2171, 2208, 1005, 2172, 2204, 996, 2002, 2197, 994] for Args { inner: ["/usr/local/bin/tree", "272", "8", "horn"] } and 10
+Time final: 808
+Time final: 821
+Time final: 1981
+Time final: 2027
+Time final: 821
+Time final: 1985
+Time final: 1828
+Time final: 2014
+Time final: 1997
+Time final: 822
+horn Result final: [808, 821, 1981, 2027, 821, 1985, 1828, 2014, 1997, 822] for Args { inner: ["/usr/local/bin/tree", "272", "8", "horn"] } and 100Running Configuration: 288 Cores: 2
+Time final: 4484
+Time final: 4500
+Time final: 4406
+Time final: 4287
+Time final: 4012
+Time final: 3990
+Time final: 4041
+Time final: 3989
+Time final: 4118
+Time final: 4284
+horn Result final: [4484, 4500, 4406, 4287, 4012, 3990, 4041, 3989, 4118, 4284] for Args { inner: ["/usr/local/bin/tree", "288", "2", "horn"] } and 3
+Time final: 2581
+Time final: 2496
+Time final: 2611
+Time final: 2584
+Time final: 2496
+Time final: 2140
+Time final: 2132
+Time final: 2181
+Time final: 2151
+Time final: 2140
+horn Result final: [2581, 2496, 2611, 2584, 2496, 2140, 2132, 2181, 2151, 2140] for Args { inner: ["/usr/local/bin/tree", "288", "2", "horn"] } and 10
+Time final: 1437
+Time final: 1427
+Time final: 1465
+Time final: 1434
+Time final: 1457
+Time final: 1425
+Time final: 1475
+Time final: 1441
+Time final: 1441
+Time final: 1421
+horn Result final: [1437, 1427, 1465, 1434, 1457, 1425, 1475, 1441, 1441, 1421] for Args { inner: ["/usr/local/bin/tree", "288", "2", "horn"] } and 100
+Running Configuration: 288 Cores: 4
+Time final: 2463
+Time final: 2455
+Time final: 2425
+Time final: 2452
+Time final: 2430
+Time final: 2417
+Time final: 2445
+Time final: 2451
+Time final: 2441
+Time final: 2451
+horn Result final: [2463, 2455, 2425, 2452, 2430, 2417, 2445, 2451, 2441, 2451] for Args { inner: ["/usr/local/bin/tree", "288", "4", "horn"] } and 3
+Time final: 2634
+Time final: 1528
+Time final: 1531
+Time final: 1556
+Time final: 2635
+Time final: 1550
+Time final: 1535
+Time final: 1542
+Time final: 1529
+Time final: 1543
+horn Result final: [2634, 1528, 1531, 1556, 2635, 1550, 1535, 1542, 1529, 1543] for Args { inner: ["/usr/local/bin/tree", "288", "4", "horn"] } and 10
+Time final: 1168
+Time final: 1172
+Time final: 2155
+Time final: 2323
+Time final: 1161
+Time final: 1147
+Time final: 1151
+Time final: 1152
+Time final: 1168
+Time final: 1141
+horn Result final: [1168, 1172, 2155, 2323, 1161, 1147, 1151, 1152, 1168, 1141] for Args { inner: ["/usr/local/bin/tree", "288", "4", "horn"] } and 100
+Running Configuration: 288 Cores: 6
+Time final: 2009
+Time final: 2010
+Time final: 3179
+Time final: 2017
+Time final: 2003
+Time final: 1978
+Time final: 3180
+Time final: 3162
+Time final: 2978
+Time final: 3145
+horn Result final: [2009, 2010, 3179, 2017, 2003, 1978, 3180, 3162, 2978, 3145] for Args { inner: ["/usr/local/bin/tree", "288", "6", "horn"] } and 3
+Time final: 2450
+Time final: 2458
+Time final: 1252
+Time final: 1263
+Time final: 2443
+Time final: 1257
+Time final: 2291
+Time final: 1259
+Time final: 1274
+Time final: 1269
+horn Result final: [2450, 2458, 1252, 1263, 2443, 1257, 2291, 1259, 1274, 1269] for Args { inner: ["/usr/local/bin/tree", "288", "6", "horn"] } and 10
+Time final: 2076
+Time final: 939
+Time final: 2095
+Time final: 938
+Time final: 2127
+Time final: 963
+Time final: 2154
+Time final: 946
+Time final: 958
+Time final: 991
+horn Result final: [2076, 939, 2095, 938, 2127, 963, 2154, 946, 958, 991] for Args { inner: ["/usr/local/bin/tree", "288", "6", "horn"] } and 100
+Running Configuration: 288 Cores: 8
+Time final: 2689
+Time final: 2890
+Time final: 1685
+Time final: 2456
+Time final: 2875
+Time final: 1693
+Time final: 1690
+Time final: 1684
+Time final: 2854
+Time final: 2848
+horn Result final: [2689, 2890, 1685, 2456, 2875, 1693, 1690, 1684, 2854, 2848] for Args { inner: ["/usr/local/bin/tree", "288", "8", "horn"] } and 3
+Time final: 1092
+Time final: 2241
+Time final: 2288
+Time final: 2263
+Time final: 2272
+Time final: 1089
+Time final: 2259
+Time final: 2263
+Time final: 2083
+Time final: 2279
+horn Result final: [1092, 2241, 2288, 2263, 2272, 1089, 2259, 2263, 2083, 2279] for Args { inner: ["/usr/local/bin/tree", "288", "8", "horn"] } and 10
+Time final: 1999
+Time final: 2042
+Time final: 1822
+Time final: 2016
+Time final: 877
+Time final: 2006
+Time final: 2027
+Time final: 859
+Time final: 2032
+Time final: 841
+horn Result final: [1999, 2042, 1822, 2016, 877, 2006, 2027, 859, 2032, 841] for Args { inner: ["/usr/local/bin/tree", "288", "8", "horn"] } and 100

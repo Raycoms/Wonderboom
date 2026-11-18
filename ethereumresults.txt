@@ -1,0 +1,4 @@
+Running Configuration: 300 Cores: 2
+Time final: 30562
+Time final: 32450
+^C
