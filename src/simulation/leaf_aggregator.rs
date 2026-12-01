@@ -11,6 +11,7 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use crate::simulation::main::{DST, RUN_POOL};
 use tokio::net::{TcpListener, TcpStream};
 use tokio::sync::{broadcast, mpsc};
+use crate::simulation::crypto;
 
 pub struct LeafAggregator {
     // Fanout.
@@ -99,7 +100,6 @@ impl LeafAggregator {
             let m = self.m;
             let local_public_keys = self.public_keys.clone();
             let i_clone = i.clone();
-            let m_copy = self.m.clone();
 
             //let proposal  = self.proposal.clone();
             RUN_POOL.spawn(async move {
@@ -124,12 +124,12 @@ impl LeafAggregator {
                     }
                 }
 
-                let sig_refs: Vec<&Signature> = sig_vec.iter().collect();
-                let agg_sig = AggregateSignature::aggregate(&sig_refs, false).unwrap();
-                let agg_pub = AggregatePublicKey::aggregate(&pub_vec, false).unwrap();
+                let len = pub_vec.len();
+                let agg_sig = crypto::sum_sigs(&sig_vec);
+                let agg_pub = crypto::sum_selected_pubs(pub_vec);
 
                 //agg_sig.to_signature().verify(false, &proposal, DST, &[], &agg_pub.to_public_key(), false);
-                final_agg_sender_copy.send((pub_bit_vec, agg_sig, agg_pub, pub_vec.len())).await.unwrap();
+                final_agg_sender_copy.send((pub_bit_vec, agg_sig, agg_pub, len)).await.unwrap();
             });
         }
 
@@ -220,7 +220,8 @@ pub async fn setup_parent_connections(sender: &mut broadcast::Sender<(BitVec, Si
 
         RUN_POOL.spawn(async move {
             let mut stream = TcpStream::connect(&addr).await.unwrap();
-
+            stream.set_nodelay(true).unwrap();
+            
             // Connect to parent for sending.
             // Just send a single message and disconnect.
             if let Ok((bit_vec, agg_sig)) = rx.recv().await {
@@ -235,10 +236,11 @@ pub async fn setup_parent_connections(sender: &mut broadcast::Sender<(BitVec, Si
                 let personal_sig = private_key.sign(&msg_bytes, DST, &[]);
 
                 let index : usize = 0;
-                stream.write(&index.to_be_bytes()).await.unwrap();
-                stream.write(&bit_vec.to_bytes()).await.unwrap();
-                stream.write(&agg_sig.to_bytes()).await.unwrap();
-                stream.write(&personal_sig.to_bytes()).await.unwrap();
+          
+                stream.write_all(&index.to_be_bytes()).await.unwrap();
+                stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+                stream.write_all(&agg_sig.to_bytes()).await.unwrap();
+                stream.write_all(&personal_sig.to_bytes()).await.unwrap();
             }
         });
     }

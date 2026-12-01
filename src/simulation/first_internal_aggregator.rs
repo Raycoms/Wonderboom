@@ -6,11 +6,12 @@ use async_channel::{Receiver, Sender};
 use bit_vec::BitVec;
 use blst::{byte};
 use blst::BLST_ERROR::BLST_SUCCESS;
-use blst::min_pk::{AggregatePublicKey, AggregateSignature, PublicKey, SecretKey, Signature};
+use blst::min_pk::{AggregateSignature, PublicKey, SecretKey, Signature};
 use rand::{thread_rng, Rng};
 use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use tokio::net::{TcpListener, TcpStream};
 use tokio::sync::{broadcast};
+use crate::simulation::crypto;
 use crate::simulation::main::{DST, RUN_POOL};
 
 pub struct FirstInternalAggregator {
@@ -124,7 +125,7 @@ impl FirstInternalAggregator {
         println!("Got all the sigs {} {}", biggest_result_map.len(), random_map.len());
 
         let proposal_copy = self.proposal.clone();
-        let biggest_future = RUN_POOL.spawn_blocking(move || {
+        let biggest_future = RUN_POOL.spawn(async move {
             // do some expensive computation
             let mut pub_vec = Vec::new();
             let mut sig_vec = Vec::new();
@@ -146,13 +147,13 @@ impl FirstInternalAggregator {
         });
 
         let proposal_copy2 = self.proposal.clone();
-        let random_future = RUN_POOL.spawn_blocking(move || {
+        let random_future = RUN_POOL.spawn(async move {
             // do some expensive computation
             let mut pub_vec = Vec::new();
             let mut sig_vec = Vec::new();
             let mut result_bit_vec = BitVec::new();
             for (idx, vec) in random_map.iter() {
-                let (bit_vec, sig, pub_key) = vec.get(thread_rng().gen_range(0..(vec.len()-1))).unwrap();
+                let (bit_vec, sig, pub_key) = vec.get(thread_rng().gen_range(0..vec.len())).unwrap();
                 result_bit_vec.extend(bit_vec);
                 sig_vec.push(sig);
                 pub_vec.push(pub_key);
@@ -255,15 +256,14 @@ pub async fn connect_to_child_nodes(m: usize, proposal: &Arc<Vec<byte>>, public_
                             if !personal_sig.verify(false, &msg, DST, &[], &local_public_keys_copy.get(group_id).unwrap(), false).eq(&BLST_SUCCESS) {
                                 println!("1 Invalid Sig from {}", address);
                             } else {
-                                let mut pubs = Vec::new();
                                 let start_index = group_id * local_m_copy;
-                                for (local_index, available) in bit_vec.iter().enumerate() {
-                                    if available {
-                                        let index = start_index + local_index;
-                                        pubs.push(local_public_keys_copy.get(index).unwrap());
-                                    }
-                                }
-                                let pub_key = AggregatePublicKey::aggregate(&pubs, false).unwrap().to_public_key();
+                                let pub_key = crypto::sum_selected_pubs(
+                                    bit_vec
+                                        .iter()
+                                        .enumerate()
+                                        .filter(|(_, available)| *available)
+                                        .map(|(i, _)| &local_public_keys_copy[start_index + i]),
+                                ).to_public_key();
 
                                 // This verify is only necessary in the worst case here. For a best/avg-case simulation we can drop this.
                                 if sig.verify(false, &local_proposal_copy, DST, &[], &pub_key, false).eq(&BLST_SUCCESS) {
@@ -301,7 +301,8 @@ pub async fn setup_parent_connections(ip: String, base_port : usize, range: usiz
 
         RUN_POOL.spawn(async move {
             let mut stream = TcpStream::connect(&addr).await.unwrap();
-
+            stream.set_nodelay(true).unwrap();
+            
             // Connect to parent for sending.
             // Just send a single message and disconnect.
             if let Ok((bit_vec, agg_sig, bit_vec2, agg_sig_2)) = rx.recv().await {
@@ -318,15 +319,17 @@ pub async fn setup_parent_connections(ip: String, base_port : usize, range: usiz
                 let personal_sig = private_key.sign(&msg_bytes, DST, &[]);
 
                 let index : usize = 0;
-                stream.write(&index.to_be_bytes()).await.unwrap();
+                
+                
+                stream.write_all(&index.to_be_bytes()).await.unwrap();
 
-                stream.write(&bit_vec.to_bytes()).await.unwrap();
-                stream.write(&agg_sig.to_bytes()).await.unwrap();
+                stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+                stream.write_all(&agg_sig.to_bytes()).await.unwrap();
 
-                stream.write(&bit_vec2.to_bytes()).await.unwrap();
-                stream.write(&agg_sig_2.to_bytes()).await.unwrap();
+                stream.write_all(&bit_vec2.to_bytes()).await.unwrap();
+                stream.write_all(&agg_sig_2.to_bytes()).await.unwrap();
 
-                stream.write(&personal_sig.to_bytes()).await.unwrap();
+                stream.write_all(&personal_sig.to_bytes()).await.unwrap();
             }
         });
     }

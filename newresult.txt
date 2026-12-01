@@ -1,0 +1,10 @@
+Running Configuration: 224 Cores: 2
+Time final: 2065
+Time final: 3206
+Time final: 2473
+Time final: 2570
+Time final: 2547
+Time final: 2051
+Time final: 1779
+Time final: 1767
+^C

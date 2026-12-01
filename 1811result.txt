@@ -1,0 +1,2 @@
+Running Configuration: 300 Cores: 2
+^C

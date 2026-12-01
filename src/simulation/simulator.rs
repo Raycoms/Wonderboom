@@ -3,8 +3,7 @@
 use crate::simulation::main::{DST, PREPARE_POOL};
 use bit_vec::BitVec;
 use blst::byte;
-use blst::min_pk::{AggregatePublicKey, AggregateSignature, PublicKey, SecretKey, Signature};
-use rand_core::RngCore;
+use blst::min_pk::{AggregateSignature, PublicKey, SecretKey, Signature};
 use std::collections::HashMap;
 use std::sync::Arc;
 use std::thread::sleep;
@@ -13,6 +12,7 @@ use tokio::io::AsyncWriteExt;
 use tokio::net::{TcpListener, TcpStream};
 use tokio::sync::broadcast;
 use tokio::sync::broadcast::Sender;
+use crate::simulation::crypto;
 
 pub struct Simulator {
     // Fanout.
@@ -66,16 +66,10 @@ impl Simulator {
         let first_depth_size = self.N/self.m;
         let mut curr_index = 0;
         for _ in 0..first_depth_size {
-            let mut curr_pub_ref_vec = Vec::new();
-            let mut curr_sig_ref_vec = Vec::new();
-            for _ in 0..self.m {
-                curr_pub_ref_vec.push(&public_keys[curr_index]);
-                curr_sig_ref_vec.push(&signatures[curr_index]);
-                curr_index+=1;
-            }
-            let agg_pub = AggregatePublicKey::aggregate(&curr_pub_ref_vec, false).unwrap().to_public_key();
-            let agg_sig = AggregateSignature::aggregate(&curr_sig_ref_vec, false).unwrap().to_signature();
+            let agg_pub = crypto::sum_pubs(&public_keys[curr_index..curr_index + self.m]).to_public_key();
+            let agg_sig = crypto::sum_sigs(&signatures[curr_index..curr_index + self.m]).to_signature();
             agg_vec.push((agg_pub, agg_sig, BitVec::from_elem(self.m, true)));
+            curr_index += self.m;
         }
         agg_map.insert(0, agg_vec);
 
@@ -108,13 +102,13 @@ impl Simulator {
                 compound_bit_vec.extend(bitvec);
 
                 if curr_sig_ref_vec.len() == (self.m/16) {
-                    let agg_pub = AggregatePublicKey::aggregate(&curr_pub_ref_vec, false).unwrap().to_public_key();
-                    let agg_sig = AggregateSignature::aggregate(&curr_sig_ref_vec, false).unwrap().to_signature();
+                    let agg_pub = crypto::sum_selected_pubs(curr_pub_ref_vec.iter().copied()).to_public_key();
+                    let agg_sig = crypto::sum_selected_sigs(curr_sig_ref_vec.iter().copied()).to_signature();
 
                     local_agg_vec.push((agg_pub, agg_sig, compound_bit_vec.clone()));
 
                     curr_sig_ref_vec.clear();
-                    curr_sig_ref_vec.clear();
+                    curr_pub_ref_vec.clear();
                     compound_bit_vec = BitVec::new();
                 }
             }
@@ -216,6 +210,8 @@ pub async fn setup_leaf_nodes(
         // Spawn a task to accept connections on this listener
         PREPARE_POOL.spawn(async move {
             let mut stream = TcpStream::connect(&addr).await.unwrap();
+            stream.set_nodelay(true).unwrap();
+
             let mut depth_channel = depth_channel.subscribe();
 
             // Spawn a new task for each connection
@@ -223,9 +219,9 @@ pub async fn setup_leaf_nodes(
 
             depth_channel.recv().await.unwrap();
 
-            stream.write(&i.to_be_bytes()).await.unwrap();
+            stream.write_all(&i.to_be_bytes()).await.unwrap();
 
-            stream.write(&clone[i].to_bytes()).await.unwrap();
+            stream.write_all(&clone[i].to_bytes()).await.unwrap();
 
             // Await second channel to close connection.
             rx.recv().await.unwrap();
@@ -281,6 +277,7 @@ pub async fn setup_children_connections(simulator: &Simulator, depth_channel: Se
         PREPARE_POOL.spawn(async move {
             let addr = format!("{}:{}", "aggregator2", 30_000);
             let mut stream = TcpStream::connect(&addr).await.unwrap();
+            stream.set_nodelay(true).unwrap();
 
             let local_idx = i / 16;
             let priv_key = priv_keys.get(local_idx).unwrap().clone();
@@ -301,11 +298,11 @@ pub async fn setup_children_connections(simulator: &Simulator, depth_channel: Se
 
             rx.recv().await.unwrap();
 
-            stream.write(&local_idx.to_be_bytes()).await.unwrap();
+            stream.write_all(&local_idx.to_be_bytes()).await.unwrap();
 
-            stream.write(&bit_vec.to_bytes()).await.unwrap();
-            stream.write(&agg_sig.to_bytes()).await.unwrap();
-            stream.write(&personal_sig.to_bytes()).await.unwrap();
+            stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+            stream.write_all(&agg_sig.to_bytes()).await.unwrap();
+            stream.write_all(&personal_sig.to_bytes()).await.unwrap();
         });
     }
 }
@@ -359,6 +356,8 @@ pub async fn setup_depth_children_connections(simulator: &Simulator, base_port: 
 
         PREPARE_POOL.spawn(async move {
             let mut stream = TcpStream::connect(&addr).await.unwrap();
+            stream.set_nodelay(true).unwrap();
+
             let copy = data_copy.get(&reverse_idx).unwrap();
             let sub_copy = copy.get(local_idx);
             if sub_copy.is_none() {
@@ -376,15 +375,15 @@ pub async fn setup_depth_children_connections(simulator: &Simulator, base_port: 
 
             let personal_sig = priv_key.sign(&msg_bytes, DST, &[]);
 
-            stream.write(&local_idx.to_be_bytes()).await.unwrap();
+            stream.write_all(&local_idx.to_be_bytes()).await.unwrap();
 
-            stream.write(&bit_vec.to_bytes()).await.unwrap();
-            stream.write(&agg_sig.to_bytes()).await.unwrap();
+            stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+            stream.write_all(&agg_sig.to_bytes()).await.unwrap();
 
-            stream.write(&bit_vec.to_bytes()).await.unwrap();
-            stream.write(&agg_sig.to_bytes()).await.unwrap();
+            stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+            stream.write_all(&agg_sig.to_bytes()).await.unwrap();
 
-            stream.write(&personal_sig.to_bytes()).await.unwrap();
+            stream.write_all(&personal_sig.to_bytes()).await.unwrap();
         });
     }
 }

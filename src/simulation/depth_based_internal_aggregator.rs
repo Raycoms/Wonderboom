@@ -1,7 +1,7 @@
 #![allow(non_snake_case)]
 
 use std::collections::{BTreeMap, HashMap};
-use std::sync::{Arc};
+use std::sync::{Arc, OnceLock};
 use std::time::Instant;
 use async_channel::{Receiver, Sender};
 use bit_vec::BitVec;
@@ -14,6 +14,7 @@ use rand::{thread_rng, Rng};
 use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use tokio::net::{TcpListener, TcpStream};
 use tokio::sync::{broadcast};
+use crate::simulation::crypto;
 use crate::simulation::main::{DST, RUN_POOL};
 
 pub struct DepthBasedInternalAggregator {
@@ -120,7 +121,6 @@ impl DepthBasedInternalAggregator {
         
         let mut total_time = 0;
         let mut setup_time = 0;
-        let mut total_count_time = 0;
         let mut runs = 0;
         while let Ok((idx, bit_vec, sig, pub_key, bit_vec2, sig2, pub2)) = self.signature_receiver.recv().await {
             runs+=1;
@@ -156,9 +156,9 @@ impl DepthBasedInternalAggregator {
 
         let time_now = Instant::now();
 
-        println!("Got all the sigs {} at depth {} total time {} {} {}", biggest_result_map.len(), self.depth, total_time, setup_time, total_count_time);
+        println!("Got all the sigs {} at depth {} total time {} {}", biggest_result_map.len(), self.depth, total_time, setup_time);
         let proposal_copy = self.proposal.clone();
-        let biggest_future = RUN_POOL.spawn_blocking(move || {
+        let biggest_future = RUN_POOL.spawn(async move {
             // do some expensive computation
             let mut pub_vec = Vec::new();
             let mut sig_vec = Vec::new();
@@ -170,7 +170,7 @@ impl DepthBasedInternalAggregator {
             // let agg_pub = AggregatePublicKey::aggregate(&pub_vec, false).unwrap().to_public_key();
             let agg_sig = AggregateSignature::aggregate(&sig_vec, false).unwrap().to_signature();
 
-            // not necessary.
+            // debug code - not necessary.
             // if !agg_sig.verify(false, &proposal_copy, DST, &[], &agg_pub, false).eq(&BLST_SUCCESS) {
             //    panic!("Failed to verify agg signature");
             // }
@@ -178,13 +178,13 @@ impl DepthBasedInternalAggregator {
         });
 
         let proposal_copy2 = self.proposal.clone();
-        let random_future = RUN_POOL.spawn_blocking(move || {
+        let random_future = RUN_POOL.spawn(async move {
             // do some expensive computation
             let mut pub_vec = Vec::new();
             let mut sig_vec = Vec::new();
             let mut random_bit_vec= BitVec::new();
             for (idx, vec) in random_map.iter() {
-                let (bit_vec, sig, pub_key) = vec.get(thread_rng().gen_range(0..(vec.len()-1))).unwrap();
+                let (bit_vec, sig, pub_key) = vec.get(thread_rng().gen_range(0..vec.len())).unwrap();
 
                 random_bit_vec.append(&mut bit_vec.clone());
 
@@ -195,7 +195,7 @@ impl DepthBasedInternalAggregator {
             //let agg_pub = AggregatePublicKey::aggregate(&pub_vec, false).unwrap().to_public_key();
             let agg_sig = AggregateSignature::aggregate(&sig_vec, false).unwrap().to_signature();
 
-            // not necessary.
+            // debug code - not necessary.
             // if !agg_sig.verify(false, &proposal_copy2, DST, &[], &agg_pub, false).eq(&BLST_SUCCESS) {
             //    panic!("Failed to verify agg signature");
             // }
@@ -237,8 +237,6 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
     let listener = TcpListener::bind(&addr).await.unwrap();
     let mut local_sender = sender.clone();
 
-    let map = Arc::new(DashMap::new());
-
     let sender_copy = signature_sender.clone();
     let public_keys_copy = public_keys.clone();
     let proposal_copy = proposal.clone();
@@ -246,7 +244,10 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
     let expected_sigs_copy : usize = expected_sigs.clone();
     let m_copy = m.clone();
     let participation_modifier = participation_modifier.clone();
+
+    let caches: Arc<Vec<OnceLock<AggregatePublicKey>>> = Arc::new((0..m / 16).map(|_| OnceLock::new()).collect());
     RUN_POOL.spawn(async move {
+
         for _ in 0..m_copy {
             let mut rx = local_sender.subscribe();
             let port_string = port.to_string();
@@ -254,8 +255,8 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
             let local_public_keys_copy = public_keys_copy.clone();
             let local_proposal_copy = proposal_copy.clone();
             let local_expected_sigs = expected_sigs_copy.clone();
-            let map = map.clone();
             let participation_modifier = participation_modifier.clone();
+            let cache_clone = caches.clone();
             match listener.accept().await {
                 Ok((mut socket, address)) => {
 
@@ -315,7 +316,6 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
                             }
                         };
 
-
                         let mut msg = sig_buffer.to_vec();
                         msg.append(&mut bit_vec_buffer.to_vec());
                         msg.append(&mut sig_buffer2.to_vec());
@@ -325,51 +325,13 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
                             println!("2 Invalid Sig from {}", address);
                         } else {
 
+                            // Based on participation rate we "skip" 1/3 of pubs here.
                             let start_index = group_id * local_expected_sigs;
-                            if !map.contains_key(&group_id) {
-                                let mut pubs = Vec::new();
+                            let pks = &local_public_keys_copy[start_index..start_index + local_expected_sigs];
 
-                                for local_index in 0..bit_vec.len() {
-                                    let index = start_index + local_index;
-                                    pubs.push(local_public_keys_copy.get(index).unwrap());
-                                }
-                                let pub_key = AggregatePublicKey::aggregate(&pubs, false).unwrap();
-                                map.insert(group_id, pub_key);
-                            }
-
-                            let mut agg_pub = map.get(&group_id).unwrap().clone();
-
-                            // Now here we do subtract instead of add!
-                            let start_index = group_id * local_expected_sigs;
-                            for (local_index, available) in bit_vec.iter().enumerate() {
-                                if !available || local_index % participation_modifier == 0 {
-                                    let index = start_index + local_index;
-                                    agg_pub.add_public_key(&invert_pub(local_public_keys_copy.get(index).unwrap()), false).unwrap();
-                                }
-                            }
-
-                            for (local_index, available) in bit_vec.iter().enumerate() {
-                                if local_index % participation_modifier == 0 {
-                                    let index = start_index + local_index;
-                                    agg_pub.add_public_key(local_public_keys_copy.get(index).unwrap(), false).unwrap();
-                                }
-                            }
-
-                            let mut pub_key2 = map.get(&group_id).unwrap().clone();
-
-                            for (local_index, available) in bit_vec2.iter().enumerate() {
-                                if !available || local_index % participation_modifier == 0 {
-                                    let index = start_index + local_index;
-                                    pub_key2.add_public_key(&invert_pub(local_public_keys_copy.get(index).unwrap()), false).unwrap();
-                                }
-                            }
-
-                            for (local_index, available) in bit_vec2.iter().enumerate() {
-                                if local_index % participation_modifier == 0 {
-                                    let index = start_index + local_index;
-                                    pub_key2.add_public_key(local_public_keys_copy.get(index).unwrap(), false).unwrap();
-                                }
-                            }
+                            let cache = &cache_clone[group_id];
+                            let agg_pub  = group_key(cache, pks, &bit_vec,  participation_modifier);
+                            let pub_key2 = group_key(cache, pks, &bit_vec2, participation_modifier);
 
                             // This verify is only necessary in the worst case here. For a best/avg-case simulation we can drop this.
                             if sig.verify(false, &local_proposal_copy, DST, &[], &agg_pub.to_public_key(), false).eq(&BLST_SUCCESS) {
@@ -395,14 +357,19 @@ pub async fn connect_to_child_nodes(ip: String, m: usize, base_port: usize, prop
     });
 }
 
-pub fn invert_pub(pk: &PublicKey) -> PublicKey {
-    let affine: &blst::blst_p1_affine = pk.into();
-    let mut p1 = blst::blst_p1::default();
-    unsafe { blst::blst_p1_from_affine(&mut p1, affine) };
-    unsafe { blst::blst_p1_cneg(&mut p1, true) };
-    let mut neg_affine = blst::blst_p1_affine::default();
-    unsafe { blst::blst_p1_to_affine(&mut neg_affine, &p1) };
-    PublicKey::from(neg_affine)
+fn group_key(cache: &OnceLock<AggregatePublicKey>, pks: &[PublicKey], bits: &BitVec, pm: usize) -> AggregatePublicKey {
+    let full = match cache.get() {
+        Some(f) => *f,
+        None => {
+            let f = crypto::sum_pubs(pks);
+            let _ = cache.set(f);
+            f
+        }
+    };
+    let missing = crypto::sum_selected_pubs(pks.iter().step_by(pm));
+    let mut pk = crypto::sub(&full, &missing);
+    pk.add_aggregate(&missing);
+    pk
 }
 
 pub async fn setup_parent_connections(ip: String, base_port : usize, range: usize, sender: &mut broadcast::Sender<(BitVec, Signature, BitVec, Signature)>, private_key: &Arc<SecretKey>, depth_channel: broadcast::Sender<()>) {
@@ -414,6 +381,7 @@ pub async fn setup_parent_connections(ip: String, base_port : usize, range: usiz
             let port = base_port + i;
             let addr = format!("{}:{}", ip, port);
             let mut stream = TcpStream::connect(&addr).await.unwrap();
+            stream.set_nodelay(true).unwrap();
 
             // Spawn a task to accept connections on this listener
             let mut rx = rx.subscribe();
@@ -438,12 +406,12 @@ pub async fn setup_parent_connections(ip: String, base_port : usize, range: usiz
                     println!("send to: {} {} {}", i.clone(), port.clone(), bit_vec.len());
 
                     let index: usize = 0;
-                    stream.write(&index.to_be_bytes()).await.unwrap();
-                    stream.write(&bit_vec.to_bytes()).await.unwrap();
-                    stream.write(&agg_sig.to_bytes()).await.unwrap();
-                    stream.write(&bit_vec2.to_bytes()).await.unwrap();
-                    stream.write(&agg_sig2.to_bytes()).await.unwrap();
-                    stream.write(&personal_sig.to_bytes()).await.unwrap();
+                    stream.write_all(&index.to_be_bytes()).await.unwrap();
+                    stream.write_all(&bit_vec.to_bytes()).await.unwrap();
+                    stream.write_all(&agg_sig.to_bytes()).await.unwrap();
+                    stream.write_all(&bit_vec2.to_bytes()).await.unwrap();
+                    stream.write_all(&agg_sig2.to_bytes()).await.unwrap();
+                    stream.write_all(&personal_sig.to_bytes()).await.unwrap();
                 }
             });
         }

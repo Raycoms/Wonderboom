@@ -14,18 +14,20 @@ echo "10.0.0.4  aggregator1" >> /etc/hosts
 echo "10.0.0.5  aggregator2" >> /etc/hosts
 echo "10.0.0.6  aggregator3" >> /etc/hosts
 
-tc qdisc add dev eth0 root netem delay 100ms
-tc qdisc add dev lo root netem delay 100ms
+tc qdisc add dev eth0 root netem delay 100ms limit 1000000
+tc qdisc add dev lo root netem delay 100ms limit 1000000
 
 ulimit -n 100000
 
-# 256 run with missing configs tomorrow!
-configurations="288 304 320"
-cores="2 4 6 8 10"
+configurations="304 320"
+cores="2 4 6 8"
+program="horn"
 
-for x in $configurations; do
-    for y in $cores; do
-          echo "Running Configuration: $x Cores: $y"
-          exec /usr/local/bin/tree "$x" "$y" | grep "final"
-    done
+for prog in $program; do
+  for x in $configurations; do
+      for y in $cores; do
+            echo "Running Configuration: $x Cores: $y"
+            exec /usr/local/bin/tree "$x" "$y" "$prog" | grep "final"
+      done
+  done
 done
